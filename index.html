@@ -601,52 +601,74 @@
                         </div>
                     </a>
 
-                    <!-- Project 4: Netflix Clone -->
-                    <a href="https://netflix-ui-clone-mauve.vercel.app/" target="_blank" rel="noopener noreferrer"
-                        class="block bg-[#0c0d11] border border-[#1f222e] rounded-xl relative overflow-hidden group hover:border-white/20 hover:-translate-y-3 hover:scale-[1.03] hover:shadow-[0_0_20px_rgba(255,255,255,0.05)] transition-all duration-300 ease-out flex flex-col justify-between cursor-pointer z-10 hover:z-20">
-
+                    <!-- Project 4: BriefReady -->
+                    <a href="https://brief-ready-silk.vercel.app" target="_blank" rel="noopener noreferrer"
+                        class="block bg-[#0c0d11] border border-[#1f222e] rounded-xl overflow-hidden group hover:border-white/20 hover:-translate-y-3 hover:scale-[1.03] hover:shadow-[0_0_20px_rgba(255,255,255,0.05)] transition-all duration-300 ease-out relative cursor-pointer z-10 hover:z-20 flex flex-col">
                         <!-- Image Container -->
-                        <div class="relative h-[200px] overflow-hidden border-b border-[#1f222e]">
-                            <img src="assets/images/NetFlix-clone.png" alt="Netflix Clone Landing Page" loading="lazy"
+                        <div
+                            class="relative h-[280px] md:h-[320px] bg-[#12141c] overflow-hidden border-b border-[#1f222e]">
+                            <div
+                                class="absolute top-5 left-5 z-10 bg-emerald-400 text-[#0c0d11] text-[10px] font-bold tracking-widest px-3 py-1 rounded-full uppercase">
+                                ACTIVE
+                            </div>
+                            <img src="./assets/images/brief-ready.png" alt="BriefReady AI Requirements Analyzer Interface"
+                                loading="lazy"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </div>
-
-                        <div class="p-8 flex flex-col justify-between flex-1 relative">
-                            <!-- Accent Border -->
-                            <div class="absolute left-0 top-0 bottom-0 w-1 bg-blue-400"></div>
-
+                        <!-- Content -->
+                        <div class="p-8 flex flex-col flex-1 justify-between">
                             <div>
-                                <div class="flex items-center justify-between mb-8 relative z-10">
-                                    <div class="text-blue-400">
-                                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                            <rect x="2" y="7" width="20" height="15" rx="2" ry="2" />
-                                            <polyline points="17 2 12 7 7 2" />
-                                        </svg>
-                                    </div>
+                                <h3
+                                    class="text-2xl font-bold text-gray-200 group-hover:text-white transition-colors mb-3 tracking-tight">
+                                    BriefReady</h3>
+                                <p class="text-gray-400 text-[14px] leading-[1.8] mb-8 min-h-[50px]">
+                                    AI-powered client requirements analyzer built in a 3-member hackathon team. Engineered
+                                    backend REST API endpoints, request schema validation, automated testing, and technical
+                                    architecture docs to convert vague client requests into citation-anchored project
+                                    briefs.
+                                </p>
+                            </div>
+                            <div>
+                                <!-- Tags -->
+                                <div class="flex flex-wrap gap-2 mb-8">
+                                    <span
+                                        class="px-3 py-1.5 bg-[#12141c] border border-[#1f222e] text-gray-300 text-[11px] font-mono rounded-sm">REST
+                                        API</span>
+                                    <span
+                                        class="px-3 py-1.5 bg-[#12141c] border border-[#1f222e] text-gray-300 text-[11px] font-mono rounded-sm">GEMINI
+                                        AI</span>
+                                    <span
+                                        class="px-3 py-1.5 bg-[#12141c] border border-[#1f222e] text-gray-300 text-[11px] font-mono rounded-sm">VALIDATION
+                                        &amp; TESTING</span>
+                                    <span
+                                        class="px-3 py-1.5 bg-[#12141c] border border-[#1f222e] text-gray-300 text-[11px] font-mono rounded-sm">RENDER
+                                        &amp; VERCEL</span>
+                                </div>
+                                <!-- Links -->
+                                <div class="flex items-center gap-6 relative z-10">
                                     <button
-                                        onclick="window.open('https://netflix-ui-clone-mauve.vercel.app/', '_blank'); event.preventDefault(); event.stopPropagation();"
-                                        title="Live Demo" aria-label="Live Demo for Netflix Clone"
-                                        class="w-10 h-10 rounded border border-[#1f222e] flex items-center justify-center text-gray-400 hover:text-white hover:border-white/30 transition-colors cursor-pointer group/btn focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400">
-                                        <svg class="w-4 h-4 group-hover/btn:translate-x-[3px] group-hover/btn:-translate-y-[3px] transition-transform duration-300"
+                                        onclick="window.open('https://brief-ready-silk.vercel.app', '_blank'); event.preventDefault(); event.stopPropagation();"
+                                        aria-label="Live Demo for BriefReady"
+                                        class="text-gray-300 hover:text-white flex items-center gap-1.5 text-[13px] font-semibold transition-colors cursor-pointer group/btn focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 rounded">
+                                        Live Demo
+                                        <svg class="w-3.5 h-3.5 group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1 transition-transform duration-300"
                                             fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
                                             <path stroke-linecap="round" stroke-linejoin="round"
                                                 d="M7 17L17 7M17 7H7M17 7V17"></path>
                                         </svg>
                                     </button>
+                                    <button
+                                        onclick="window.open('https://github.com/techashutosh03/BriefReady', '_blank'); event.preventDefault(); event.stopPropagation();"
+                                        aria-label="GitHub Repository for BriefReady"
+                                        class="text-gray-300 hover:text-white flex items-center gap-1.5 text-[13px] font-semibold transition-colors cursor-pointer group/btn focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 rounded">
+                                        GitHub
+                                        <svg class="w-4 h-4 group-hover/btn:scale-110 transition-transform duration-300"
+                                            fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                        </svg>
+                                    </button>
                                 </div>
-
-                                <h3
-                                    class="text-[22px] font-bold text-gray-200 group-hover:text-white transition-colors mb-3 tracking-tight">
-                                    Netflix Clone</h3>
-                                <p class="text-gray-400 text-[14px] leading-[1.8] mb-8">
-                                    Pixel-perfect landing page clone showcasing mastery of modern CSS architectures and
-                                    responsive design patterns.
-                                </p>
-                            </div>
-
-                            <div class="font-mono text-[10px] font-bold tracking-widest uppercase text-blue-400">
-                                HTML5 • CSS3 • JAVASCRIPT
                             </div>
                         </div>
                     </a>
